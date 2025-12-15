@@ -1,0 +1,7 @@
+{
+  "name": "PantaneA1",
+  "description": "A high-fidelity AI chat interface featuring a moody login aesthetic and a glassmorphic chat experience, powered by Google Gemini 2.5 Flash.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
